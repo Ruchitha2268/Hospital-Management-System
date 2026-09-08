@@ -524,7 +524,7 @@ This project provides practical experience with:
 
 
 
-\*\*Abhinaya Sri Bandari\*\*
+\*\*Ruchitha Bathini\*\*
 
 
 
